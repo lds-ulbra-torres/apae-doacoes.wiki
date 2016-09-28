@@ -1,7 +1,5 @@
 Welcome to the APAE Project wiki!
 
-#Padrão de nomenclaturas
-
 ##Nomes de arquivos
 * utiliza notação camelCase
 * nome do arquivo deve ser igual ao nome do Model, Controller e conter letra maiuscula no começo.
