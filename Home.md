@@ -1,4 +1,4 @@
-#Padrão de Nomeclaturas
+#Padrão de Nomenclaturas
 
 ##Nomes de arquivos
 * utiliza notação camelCase
