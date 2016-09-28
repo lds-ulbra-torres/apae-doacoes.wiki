@@ -1,4 +1,4 @@
-Welcome to the APAE Project wiki!
+#Padrão de Nomeclaturas
 
 ##Nomes de arquivos
 * utiliza notação camelCase
@@ -51,16 +51,9 @@ Welcome to the APAE Project wiki!
 ##Controller
 <code>
 index(){ }
-
 New(){ }
-
 Create(){ }
-
 Edit(){ }
-
 Update(){ }
-
 Delete(){ }
-
-
 </code>
