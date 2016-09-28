@@ -49,11 +49,9 @@
 *  function validaCep($cep) {}
 
 ##Controller
-<code>
-index(){ }
-New(){ }
-Create(){ }
-Edit(){ }
-Update(){ }
-Delete(){ }
-</code>
+<code>index(){ } //Carrega View index</code>
+<code>New(){ } //Carrega View de Form</code>
+<code>Create(){ } //Faz a operação de create</code>
+<code>Edit(){ } //Carrega View de editar</code>
+<code>Update(){ } //Faz a operação de update</code>
+<code>Delete(){ } //Faz a operação de delete</code>
