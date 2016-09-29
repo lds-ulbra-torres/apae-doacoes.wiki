@@ -51,7 +51,7 @@
 ##Controller
 <code>index(){ } //Carrega View index</code>
 
-<code>New(){ } //Carrega View de Form</code>
+<code>Add(){ } //Carrega View de Form</code>
 
 <code>Create(){ } //Faz a operação de create</code>
 
