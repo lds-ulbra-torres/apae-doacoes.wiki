@@ -51,12 +51,12 @@
 ##Controller
 <code>index(){ } //Carrega View index</code>
 
-<code>Add(){ } //Carrega View de Form</code>
+<code>add(){ } //Carrega View de Form</code>
 
-<code>Create(){ } //Faz a operação de create</code>
+<code>create(){ } //Faz a operação de create</code>
 
-<code>Edit(){ } //Carrega View de editar</code>
+<code>edit(){ } //Carrega View de editar</code>
 
-<code>Update(){ } //Faz a operação de update</code>
+<code>update(){ } //Faz a operação de update</code>
 
-<code>Delete(){ } //Faz a operação de delete</code>
+<code>delete(){ } //Faz a operação de delete</code>
