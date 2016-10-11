@@ -48,6 +48,20 @@
 
 *  function validaCep($cep) {}
 
+##Model para Crud
+<code>GetOne(){ } //retrona um objeto</code>
+
+<code>GetAll(){ } //Retorna uma lista com todos os objetos</code>
+
+<code>Get(){parametro pPesquisa} //Retorna uma lista de objetos conforme parâmetro de pesquisa</code>
+
+<code>Create(){object pObj } //Insert de um objeto no db</code>
+
+<code>Update(){object pObj } //atualiza um objeto no db</code>
+
+<code>Delete(type pId){ } //Deleta um objeto no banco</code>
+
+
 ##Controller
 <code>index(){ } //Carrega View index</code>
 
