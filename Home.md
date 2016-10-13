@@ -37,23 +37,19 @@
 * Não alterar códigos do Framework
 * Utilizar CSS sempre em arquivos externos
 
-##SQL
-* Comandos SQL em MAIÚSCULO
-* Nomes de tabelas, colunas, schemas, etc... em letras minúsculas e separadas por underline
-
 ##Outros
 * Comentar códigos. Formato: data, autor e comentario
 * Estilo de comentário: 
 * /**
-*  * @author Djian - 13-10-2016 - Validação de Cep
-*  * @param cep- O cep que será validado
-*  * @return - se o cep é válido ou não
+*  * @author Gabriel - 10-10-2016 - Validação de Cep
+*  * @param cpf - O cpf que será validado
+*  * @return - se o cpf é válido ou não
 *  */
 
 *  function validaCep($cep) {}
 
 ##Model para Crud
-<code>GetOne(){ } //retorna um objeto</code>
+<code>GetOne(){ } //retrona um objeto</code>
 
 <code>GetAll(){ } //Retorna uma lista com todos os objetos</code>
 
