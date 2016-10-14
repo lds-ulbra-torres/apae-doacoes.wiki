@@ -22,7 +22,6 @@
 * Nome da variável deve dizer claramente o que a variável é e faz
 * Variáveis do tipo boolean devem receber nomes que impliquem verdadeiro ou falso acabou, ok, feito, sucesso
 * Não utilizar nomes temporários ou nomes que não guardam significado temp1, temp2, var1, var2, xx4.
-* Passar dados de formularios com array dentro de array ex: $data['tipoConteudo']
 
 ##Classes e objetos
 * Nome de objeto, singular. Listas, plural. Ex: Objeto obj, List<Objeto> objs.
@@ -54,7 +53,6 @@
 *  * @param {number} cpf O cpf que será validado
 *  * @return {boolean} Se o cpf é válido ou não
 *  */
-
 *  function validaCpf($cpf) {}
 
 ##Model para Crud
@@ -83,3 +81,6 @@
 <code>update() { } //Faz a operação de update</code>
 
 <code>delete() { } //Faz a operação de delete</code>
+
+##Views
+* Passar dados para view através de array associativo, onde $data['object'] = Object, na view será acessível através da chave $object.
