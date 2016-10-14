@@ -45,15 +45,19 @@
 * Comentar códigos. Formato: data, autor e comentario
 * Obs.: Comentar quando necessário, operações muito comuns não são necessários comentários,
 * somente change-logs, ex: Alterado em 12-10-2016, por quem, porquê.
-* Estilo de comentário: 
+* Estilo de comentário para headers de arquivos:
 * /**
-*  * @author Gabriel
-*  * @since 10-10-2016
+*  * @author Linus Torvalds
+*  * @since 01-01-1970
+*  */
+* Estilo de comentário para funções/métodos: 
+* /**
 *  * @description Valida um cpf, seu formato e autenticidade
 *  * @param {number} cpf O cpf que será validado
 *  * @return {boolean} Se o cpf é válido ou não
 *  */
 *  function validaCpf($cpf) {}
+*
 
 ##Model para Crud
 <code>GetBy<field>(Param param) { } //retorna um objeto através de um field específico</code>
