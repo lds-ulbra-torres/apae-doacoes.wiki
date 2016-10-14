@@ -1,10 +1,9 @@
 #Padrão de Nomenclaturas
 
 ##Nomes de arquivos
-* utiliza notação camelCase
-* nome do arquivo deve ser igual ao nome do Model, Controller e conter letra maiuscula no começo.
-* nome do model sempre deve ser NomeModel. Ex. UserModel. (singular)
-* nome do controller sempre deve ser NomeController. Ex. UsersController (plural)
+* utiliza notação UpperCamelCase
+* nome do arquivo deve ser igual ao nome do Model, Controller e conter letra maíuscula no começo.
+* nome de models e controllers sempre deve conter o nome da classe de domínio seguido do prefixo da classe. Ex. UsersModel, UsersController (plural)
 
 * Evitar acentos, mesmo que o contexto permita como em nomes de arquivos. 
 
@@ -12,6 +11,12 @@
 * Evite abreviar a não ser em casos já conhecidos. ex. CPF, UF.
 * Preposições devem normalmente ser omitidas.
 * Comentar código quando necessário!
+
+##Base de Dados
+* Utiliza nomenclatura snake_case (underscore)
+* Nome do banco 'nomedb' ou 'nome_composto_db'
+* Fields id_entity, name_entity
+* Fields que possam se repetir em outras tabelas, especificar o contexto. Ex: name_entity, name_street, name_city;
 
 ##Variáveis
 * Nome da variável deve dizer claramente o que a variável é e faz
@@ -21,56 +26,60 @@
 
 ##Classes e objetos
 * Nome de objeto, singular. Listas, plural. Ex: Objeto obj, List<Objeto> objs.
-* Nome de classes, letra inicial maiúscula e nomeclatura CamelCase.
+* Nome de classes, letra inicial maiúscula e nomenclatura CamelCase.
 
 ##Funções
 * Nome do método não deve conter o nome da classe na qual ele se aplica
-* Receber paremetro da rota pelo metodo do controller ex: function buscaCep($param) {}
+* Receber parâmetro da rota pelo método do controller ex: function buscaCep($param) {}
 
 ##JS
-* Reutilizar o maximo de funções possiveis
+* Reutilizar o máximo de funções possíveis
 * Criar arquivos externos
 * Não usar PHP no JS
-* Dividir arquivos por modulos do sistema
+* Dividir arquivos por módulos do sistema
 
 ##CSS
 * Não alterar códigos do Framework
 * Utilizar CSS sempre em arquivos externos
 
-##Outros
+##Outros e não menos importantes
 * Comentar códigos. Formato: data, autor e comentario
+* Obs.: Comentar quando necessário, operações muito comuns não são necessários comentários,
+* somente change-logs, ex: Alterado em 12-10-2016, por quem, porquê.
 * Estilo de comentário: 
 * /**
-*  * @author Gabriel - 10-10-2016 - Validação de Cep
-*  * @param cpf - O cpf que será validado
-*  * @return - se o cpf é válido ou não
+*  * @author Gabriel
+*  * @since 10-10-2016
+*  * @description Valida um cpf, seu formato e autenticidade
+*  * @param {number} cpf O cpf que será validado
+*  * @return {boolean} Se o cpf é válido ou não
 *  */
 
-*  function validaCep($cep) {}
+*  function validaCpf($cpf) {}
 
 ##Model para Crud
-<code>GetOne(){ } //retrona um objeto</code>
+<code>GetBy<field>(Param param) { } //retorna um objeto através de um field específico</code>
 
-<code>GetAll(){ } //Retorna uma lista com todos os objetos</code>
+<code>GetAll() { } //Retorna uma lista com todos os objetos</code>
 
-<code>Get(){parametro pPesquisa} //Retorna uma lista de objetos conforme parâmetro de pesquisa</code>
+<code>GetAllBy<field>(Param param){ } //Retorna uma lista com todos os objetos filtrados por especificação</code>
 
-<code>Create(){object pObj } //Insert de um objeto no db</code>
+<code>Create(Object object) { } //Insert de um objeto no db</code>
 
-<code>Update(){object pObj } //atualiza um objeto no db</code>
+<code>Update(Object object) { } //atualiza um objeto no db</code>
 
-<code>Delete(type pId){ } //Deleta um objeto no banco</code>
+<code>Delete(Param param) { } //Deleta um objeto no banco</code>
 
 
 ##Controller
-<code>index(){ } //Carrega View index</code>
+<code>index() { } //Carrega View index</code>
 
-<code>add(){ } //Carrega View de Form</code>
+<code>new() { } //Carrega View de Form</code>
 
-<code>create(){ } //Faz a operação de create</code>
+<code>create() { } //Faz a operação de create</code>
 
-<code>edit(){ } //Carrega View de editar</code>
+<code>edit() { } //Carrega View de editar</code>
 
-<code>update(){ } //Faz a operação de update</code>
+<code>update() { } //Faz a operação de update</code>
 
-<code>delete(){ } //Faz a operação de delete</code>
+<code>delete() { } //Faz a operação de delete</code>
