@@ -41,7 +41,7 @@
 * Não alterar códigos do Framework
 * Utilizar CSS sempre em arquivos externos
 
-##Outros e não menos importantes
+##Documentação de Classes e Funções
 * Comentar códigos. Formato: data, autor e comentario
 * Obs.: Comentar quando necessário, operações muito comuns não são necessários comentários,
 * somente change-logs, ex: Alterado em 12-10-2016, por quem, porquê.
@@ -52,12 +52,13 @@
 *  */
 * Estilo de comentário para funções/métodos: 
 * /**
+*  * @author Bill Gates (se for diferente dos autores da classe)
 *  * @description Valida um cpf, seu formato e autenticidade
+*  * @see Alguma referência à APIs, classes, etc.. (optional)
 *  * @param {number} cpf O cpf que será validado
 *  * @return {boolean} Se o cpf é válido ou não
 *  */
 *  function validaCpf($cpf) {}
-*
 
 ##Model para Crud
 <code>GetBy<field>(Param param) { } //retorna um objeto através de um field específico</code>
