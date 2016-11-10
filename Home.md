@@ -14,15 +14,15 @@
 
 ##Hierarquia de Arquivos e Rotas
 * Diretório deve se chamar o nome do contexto e as rotas devem acompanhar o prefixo, Ex: Users
-Views
+- Views
   - Users
     - usersList
     - usersDialog
-JS
+- JS
   - Users
     - users-controller.js
     - users-dialog.js
-Rotas
+- Rotas
   - Users
   - Users/$id
   - Users/Create
