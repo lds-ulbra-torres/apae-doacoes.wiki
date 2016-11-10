@@ -12,6 +12,22 @@
 * Preposições devem normalmente ser omitidas.
 * Comentar código quando necessário!
 
+##Hierarquia de Arquivos e Rotas
+* Diretório deve se chamar o nome do contexto e as rotas devem acompanhar o prefixo, Ex: Users
+Views
+  - Users
+    - usersList
+    - usersDialog
+JS
+  - Users
+    - users-controller.js
+    - users-dialog.js
+Rotas
+  - Users
+  - Users/$id
+  - Users/Create
+  - Users/Acao
+
 ##Base de Dados
 * Utiliza nomenclatura snake_case (underscore)
 * Nome do banco 'nomedb' ou 'nome_composto_db'
